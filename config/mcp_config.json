@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/home/workspace/Documents/my-projects/Personal Projects/AI/AI-Employee-Silver-tier\\AI_Employee_Vault"],
+      "description": "Built-in filesystem access for vault operations"
+    },
+    "playwright": {
+      "command": "node",
+      "args": ["/home/workspace/Documents/my-projects/Personal Projects/AI/AI-Employee-Silver-tier\\.claude\\skills\\browsing-with-playwright\\scripts\\mcp-server.js"],
+      "env": {
+        "HEADLESS": "false"
+      },
+      "description": "Browser automation for WhatsApp and LinkedIn"
+    }
+  },
+  "notes": {
+    "setup_instructions": [
+      "1. This file should be placed at: ~/.config\\claude-code\\mcp.json (Linux)",
+      "2. Or at: ~/.config/claude-code/mcp.json (Mac/Linux)",
+      "3. Restart Claude Code after making changes",
+      "4. Test with: claude --list-mcp-servers"
+    ],
+    "gmail_mcp": {
+      "status": "Not implemented yet",
+      "alternative": "Using Gmail API directly in Python scripts",
+      "future": "Can add dedicated Gmail MCP server for better integration"
+    },
+    "email_mcp_example": {
+      "comment": "Example of how to add email MCP when available",
+      "config": {
+        "email": {
+          "command": "node",
+          "args": ["/path/to/email-mcp/index.js"],
+          "env": {
+            "GMAIL_CREDENTIALS": "/home/workspace/Documents/my-projects/Personal Projects/AI/AI-Employee-Silver-tier\\client_secret_google_oauth.json"
+          }
+        }
+      }
+    }
+  }
+}
